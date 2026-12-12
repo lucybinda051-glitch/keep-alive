@@ -8,3 +8,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: curl -fsS --max-time 60 https://research-helper-39j3.onrender.com || true
+      - run: curl -fsS --max-time 60 https://abrea-cse-reviewer.onrender.com/ || true
